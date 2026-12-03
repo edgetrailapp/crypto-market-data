@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Crypto market data by Edgetrail"
+authors:
+  - name: "Edgetrail (LudusNovus LLC)"
+    website: "https://edgetrail.app"
+date-released: 2026-11-04
+url: "https://edgetrail.app/data/"
+license: CC-BY-4.0
+type: dataset
