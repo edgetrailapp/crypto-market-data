@@ -1,0 +1,73 @@
+Section,Field,My plan,Example (illustration)
+Markets and sessions,Markets I trade,,BTCUSDT and ETHUSDT perpetuals
+Markets and sessions,Timeframes,,"4h for direction, 15m for entries"
+Markets and sessions,Hours I trade,,08:00-12:00 and 14:00-17:00 UTC
+Markets and sessions,What I leave alone,,"Low-cap coins, the first 15 minutes after high-impact news"
+Setup (one block per setup),Name,,ETH 4h breakout
+Setup (one block per setup),Short description,,Break of structure on the 4h chart
+Setup (one block per setup),Coin / market,,ETH
+Setup (one block per setup),Timeframe,,4h
+Setup (one block per setup),Entry,,Candle close that confirms the break
+Setup (one block per setup),Stop,,"Below the last higher low (long), above the last lower high (short)"
+Setup (one block per setup),Target,,2R
+Setup (one block per setup),Early-exit strategy,,Exit at break-even if the 4h candle closes back inside the range
+Setup (one block per setup),Risk rules,,"0.5 % per trade, max. 2 open trades"
+Setup (one block per setup),Extra rule,,No entry when funding is extreme
+Risk,Account balance,,"10,000"
+Risk,Risk per trade (%),,0.5
+Risk,Money at risk per trade,,50
+Risk,Max trades per day,,3
+Risk,Max daily loss,,150
+Risk,After hitting the daily max,,"Stop for the day, write the EODR"
+Prop firm rules (if any),Firm and plan,,e.g. 2-Step challenge
+Prop firm rules (if any),Account size,,"100,000"
+Prop firm rules (if any),Max daily loss (%) and how it is measured,,"5 % of the initial balance, from the balance at the firm's midnight"
+Prop firm rules (if any),Max drawdown (%) and type,,"10 %, static"
+Prop firm rules (if any),Profit target (%),,10
+Prop firm rules (if any),Minimum trading days,,4
+Prop firm rules (if any),Day boundary / time zone of the firm,,e.g. midnight CE(S)T or 00:00 UTC
+Prop firm rules (if any),Challenge start,,Date
+Before the session: Can I trade today?,Sleep (h),,7.5
+Before the session: Can I trade today?,"Energy (1 = drained, 5 = fresh)",,4
+Before the session: Can I trade today?,"Calm (1 = stressed, 5 = calm)",,4
+Before the session: Can I trade today?,Clear plan? (yes/no),,yes
+Before the session: Can I trade today?,Trying to win back losses? (yes/no),,no
+Before the session: Can I trade today?,High-impact news soon? (yes/no),,no
+Before the session: Can I trade today?,Market picture (clear / range / choppy / news-driven),,range
+Before the session: Can I trade today?,My own question,,Read yesterday's analysis? (yes is good)
+Before the session: Can I trade today?,Decision (full size / reduced / no trading today),,full size
+Morning market analysis,Morning thoughts,,What happened overnight?
+Morning market analysis,Bias per market and timeframe,,"ETH 4h bullish, 15m range"
+Morning market analysis,Key levels,,"Range high, previous day high"
+Morning market analysis,Order flow,,"OI, CVD, funding"
+Morning market analysis,"Plan per market (setup, entry, invalidation)",,"Long on a 15m reclaim of the range high, invalid below it"
+Morning market analysis,Intermarket,,"BTC dominance, S&P 500 futures"
+Morning market analysis,Sentiment,,Fear & Greed value
+Morning market analysis,Events and news,,US CPI at 12:30 UTC (high)
+Morning market analysis,"Trade plan: what I wait for, what I leave alone",,Only A setups at the range edges
+Morning market analysis,Max trades today,,2
+Morning market analysis,Max loss today,,100
+After every trade,System,,ETH 4h breakout
+After every trade,Rules followed?,,yes / no
+After every trade,Mistakes,,Moved the stop
+After every trade,Emotion / state,,Calm
+After every trade,Screenshot,,Chart before and after
+End of day review,Followed the plan (yes / partly / no),,partly
+End of day review,Day grade (A-F),,B
+End of day review,What went well,,Waited for the reclaim
+End of day review,What didn't work,,Second trade outside my hours
+End of day review,Lesson,,One sentence you will still remember tomorrow
+End of day review,Mood,,Tired
+End of day review,Morning bias check per market (right / mixed / wrong),,ETH: right
+End of day review,Focus for tomorrow,,Only A setups at range edges
+Weekly review,"Weekly goals (max. 10), ticked off",,No trade before 09:30
+Weekly review,Week grade (A-F),,B
+Weekly review,Keep,,What worked?
+Weekly review,Stop,,What should I stop doing?
+Weekly review,Start,,What will I try next week?
+Weekly review,Lesson of the week,,One sentence
+Weekly review,Notes,,"Market phase, events"
+Weekly review,Focus next week,,One sentence
+Rules I never break,Rule 1,,No trade without a stop
+Rules I never break,Rule 2,,Daily max reached = done for the day
+Rules I never break,Rule 3,,No new setup during a challenge
