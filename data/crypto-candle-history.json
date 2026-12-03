@@ -1,0 +1,2445 @@
+{
+ "quelle": "https://edgetrail.app/data/crypto-candle-history/",
+ "lizenz": "https://creativecommons.org/licenses/by/4.0/",
+ "lizenzHinweis": "Licence: CC BY 4.0 – please cite “Edgetrail (edgetrail.app)” as the source.",
+ "gemessen": "2026-11-04T16:18:16.242Z",
+ "stand": "2026-11-04",
+ "anfragen": 2980,
+ "methode": "Marktlisten wie btMaerkte (nur gehandelte Märkte). Erste 1m-Kerze: Binance klines startTime=0; Bybit/OKX Monat→Tag→Minute (Fallback Binärsuche); Coinbase Tageskerzen rückwärts, dann Stunden und Minuten vorwärts. Rang = Summe 24h-Umsatz in USD über alle neun Marktarten, ohne Stablecoins und Fiat.",
+ "anzahl": {
+  "linear": 927,
+  "spot": 521,
+  "inverse": 26,
+  "bn_usdm": 799,
+  "bn_spot": 1366,
+  "bn_coinm": 30,
+  "okx_swap": 540,
+  "okx_spot": 1210,
+  "cb_spot": 516,
+  "bn_usdmPerp": 559
+ },
+ "tradfi": {
+  "linear": 302,
+  "spot": 11,
+  "inverse": 0,
+  "bn_usdm": 236,
+  "bn_spot": 0,
+  "bn_coinm": 0,
+  "okx_swap": 236,
+  "okx_spot": 198,
+  "cb_spot": 0
+ },
+ "arten": {
+  "linear": {
+   "boerse": "bybit",
+   "maerkte": 927,
+   "tradfi": 302,
+   "perps": 887,
+   "futures": 40,
+   "gemessen": 47,
+   "frueheste": {
+    "symbol": "BTCUSDT",
+    "erste1m": "2020-03-25T10:36:00Z"
+   },
+   "gelistetProJahr": {
+    "2018": 4,
+    "2020": 1,
+    "2021": 75,
+    "2022": 52,
+    "2023": 58,
+    "2024": 120,
+    "2025": 199,
+    "2026": 116
+   }
+  },
+  "spot": {
+   "boerse": "bybit",
+   "maerkte": 521,
+   "tradfi": 11,
+   "perps": 0,
+   "futures": 0,
+   "gemessen": 47,
+   "frueheste": {
+    "symbol": "BTCUSDT",
+    "erste1m": "2021-07-05T12:00:00Z"
+   },
+   "gelistetProJahr": null
+  },
+  "inverse": {
+   "boerse": "bybit",
+   "maerkte": 26,
+   "tradfi": 0,
+   "perps": 22,
+   "futures": 4,
+   "gemessen": 22,
+   "frueheste": {
+    "symbol": "BTCUSD",
+    "erste1m": "2018-11-14T16:00:00Z"
+   },
+   "gelistetProJahr": {
+    "2018": 1,
+    "2019": 2,
+    "2021": 1,
+    "2022": 2,
+    "2024": 1,
+    "2025": 14,
+    "2026": 5
+   }
+  },
+  "bn_usdm": {
+   "boerse": "binance",
+   "maerkte": 799,
+   "tradfi": 236,
+   "perps": 795,
+   "futures": 4,
+   "gemessen": 53,
+   "frueheste": {
+    "symbol": "BTCUSDT",
+    "erste1m": "2019-09-08T17:57:00Z"
+   },
+   "gelistetProJahr": {
+    "2019": 3,
+    "2020": 53,
+    "2021": 33,
+    "2022": 16,
+    "2023": 67,
+    "2024": 119,
+    "2025": 214,
+    "2026": 58
+   }
+  },
+  "bn_spot": {
+   "boerse": "binance",
+   "maerkte": 1366,
+   "tradfi": 0,
+   "perps": 0,
+   "futures": 0,
+   "gemessen": 47,
+   "frueheste": {
+    "symbol": "BTCUSDT",
+    "erste1m": "2017-08-17T04:00:00Z"
+   },
+   "gelistetProJahr": null
+  },
+  "bn_coinm": {
+   "boerse": "binance",
+   "maerkte": 30,
+   "tradfi": 0,
+   "perps": 20,
+   "futures": 10,
+   "gemessen": 20,
+   "frueheste": {
+    "symbol": "BTCUSD-PERP",
+    "erste1m": "2020-08-11T07:02:00Z"
+   },
+   "gelistetProJahr": {
+    "2020": 12,
+    "2021": 7,
+    "2024": 1,
+    "2026": 10
+   }
+  },
+  "okx_swap": {
+   "boerse": "okx",
+   "maerkte": 540,
+   "tradfi": 236,
+   "perps": 540,
+   "futures": 0,
+   "gemessen": 57,
+   "frueheste": {
+    "symbol": "BTC-USD-SWAP",
+    "erste1m": "2019-10-01T00:00:00Z"
+   },
+   "gelistetProJahr": {
+    "2018": 6,
+    "2019": 9,
+    "2020": 38,
+    "2021": 24,
+    "2022": 8,
+    "2023": 28,
+    "2024": 46,
+    "2025": 90,
+    "2026": 55
+   }
+  },
+  "okx_spot": {
+   "boerse": "okx",
+   "maerkte": 1210,
+   "tradfi": 198,
+   "perps": 0,
+   "futures": 0,
+   "gemessen": 40,
+   "frueheste": {
+    "symbol": "BTC-USDT",
+    "erste1m": "2018-01-11T11:12:00Z"
+   },
+   "gelistetProJahr": {
+    "2021": 109,
+    "2022": 23,
+    "2023": 48,
+    "2024": 110,
+    "2025": 97,
+    "2026": 625
+   }
+  },
+  "cb_spot": {
+   "boerse": "coinbase",
+   "maerkte": 516,
+   "tradfi": 0,
+   "perps": 0,
+   "futures": 0,
+   "gemessen": 40,
+   "frueheste": {
+    "symbol": "BTC-USD",
+    "erste1m": "2015-07-20T21:00:00Z"
+   },
+   "gelistetProJahr": null
+  }
+ },
+ "symbole": [
+  {
+   "rang": 1,
+   "basis": "BTC",
+   "umsatz24hUsd": 49449199727,
+   "maerkte": {
+    "linear": {
+     "symbol": "BTCUSDT",
+     "erste1m": "2020-03-25T10:36:00Z"
+    },
+    "spot": {
+     "symbol": "BTCUSDT",
+     "erste1m": "2021-07-05T12:00:00Z"
+    },
+    "inverse": {
+     "symbol": "BTCUSD",
+     "erste1m": "2018-11-14T16:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "BTCUSDT",
+     "erste1m": "2019-09-08T17:57:00Z"
+    },
+    "bn_spot": {
+     "symbol": "BTCUSDT",
+     "erste1m": "2017-08-17T04:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "BTCUSD-PERP",
+     "erste1m": "2020-08-11T07:02:00Z"
+    },
+    "okx_swap": {
+     "symbol": "BTC-USDT-SWAP",
+     "erste1m": "2019-12-16T06:09:00Z"
+    },
+    "okx_spot": {
+     "symbol": "BTC-USDT",
+     "erste1m": "2018-01-11T11:12:00Z"
+    },
+    "cb_spot": {
+     "symbol": "BTC-USD",
+     "erste1m": "2015-07-20T21:00:00Z"
+    }
+   }
+  },
+  {
+   "rang": 2,
+   "basis": "ETH",
+   "umsatz24hUsd": 32822558565,
+   "maerkte": {
+    "linear": {
+     "symbol": "ETHUSDT",
+     "erste1m": "2021-03-15T00:00:00Z"
+    },
+    "spot": {
+     "symbol": "ETHUSDT",
+     "erste1m": "2021-07-05T12:00:00Z"
+    },
+    "inverse": {
+     "symbol": "ETHUSD",
+     "erste1m": "2019-01-25T04:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ETHUSDT",
+     "erste1m": "2019-11-27T07:45:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ETHUSDT",
+     "erste1m": "2017-08-17T04:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "ETHUSD-PERP",
+     "erste1m": "2020-08-18T07:01:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ETH-USDT-SWAP",
+     "erste1m": "2019-12-25T00:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ETH-USDT",
+     "erste1m": "2018-01-11T11:12:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ETH-USD",
+     "erste1m": "2016-05-18T00:14:00Z"
+    }
+   }
+  },
+  {
+   "rang": 3,
+   "basis": "ZEC",
+   "umsatz24hUsd": 6375488428,
+   "maerkte": {
+    "linear": {
+     "symbol": "ZECUSDT",
+     "erste1m": "2021-11-24T07:46:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ZECUSDT",
+     "erste1m": "2020-02-05T08:01:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ZECUSDT",
+     "erste1m": "2019-03-21T04:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ZEC-USDT-SWAP",
+     "erste1m": "2025-11-06T03:15:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ZEC-USDT",
+     "erste1m": "2025-11-24T12:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ZEC-USD",
+     "erste1m": "2020-12-08T17:15:00Z"
+    }
+   }
+  },
+  {
+   "rang": 4,
+   "basis": "SOL",
+   "umsatz24hUsd": 5102319763,
+   "maerkte": {
+    "linear": {
+     "symbol": "SOLUSDT",
+     "erste1m": "2021-10-15T00:00:00Z"
+    },
+    "spot": {
+     "symbol": "SOLUSDT",
+     "erste1m": "2021-10-21T07:30:00Z"
+    },
+    "inverse": {
+     "symbol": "SOLUSD",
+     "erste1m": "2024-04-10T08:17:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "SOLUSDT",
+     "erste1m": "2020-09-14T07:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "SOLUSDT",
+     "erste1m": "2020-08-11T06:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "SOLUSD-PERP",
+     "erste1m": "2021-09-02T03:33:00Z"
+    },
+    "okx_swap": {
+     "symbol": "SOL-USDT-SWAP",
+     "erste1m": "2021-01-22T06:55:00Z"
+    },
+    "okx_spot": {
+     "symbol": "SOL-USDT",
+     "erste1m": "2020-09-30T10:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "SOL-USD",
+     "erste1m": "2021-06-17T16:08:00Z"
+    }
+   }
+  },
+  {
+   "rang": 5,
+   "basis": "XRP",
+   "umsatz24hUsd": 2433527151,
+   "maerkte": {
+    "linear": {
+     "symbol": "XRPUSDT",
+     "erste1m": "2021-05-13T09:34:00Z"
+    },
+    "spot": {
+     "symbol": "XRPUSDT",
+     "erste1m": "2021-07-20T02:00:00Z"
+    },
+    "inverse": {
+     "symbol": "XRPUSD",
+     "erste1m": "2019-04-22T09:58:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "XRPUSDT",
+     "erste1m": "2020-01-06T08:21:00Z"
+    },
+    "bn_spot": {
+     "symbol": "XRPUSDT",
+     "erste1m": "2018-05-04T08:11:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "XRPUSD-PERP",
+     "erste1m": "2020-09-09T07:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "XRP-USDT-SWAP",
+     "erste1m": "2019-12-31T00:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "XRP-USDT",
+     "erste1m": "2018-01-11T11:12:00Z"
+    },
+    "cb_spot": {
+     "symbol": "XRP-USD",
+     "erste1m": "2019-02-26T17:04:00Z"
+    }
+   }
+  },
+  {
+   "rang": 6,
+   "basis": "HYPE",
+   "umsatz24hUsd": 2113246106,
+   "maerkte": {
+    "linear": {
+     "symbol": "HYPEUSDT",
+     "erste1m": "2024-12-05T12:55:00Z"
+    },
+    "spot": {
+     "symbol": "HYPEUSDT",
+     "erste1m": "2025-07-11T09:00:00Z"
+    },
+    "inverse": {
+     "symbol": "HYPEUSD",
+     "erste1m": "2026-07-07T13:53:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "HYPEUSDT",
+     "erste1m": "2025-05-30T10:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "HYPEUSDT",
+     "erste1m": "2026-09-24T11:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "HYPE-USDT-SWAP",
+     "erste1m": "2025-02-21T07:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "HYPE-USDT",
+     "erste1m": "2025-11-04T14:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "HYPE-USD",
+     "erste1m": "2026-02-05T19:24:00Z"
+    }
+   }
+  },
+  {
+   "rang": 7,
+   "basis": "NEAR",
+   "umsatz24hUsd": 1548428271,
+   "maerkte": {
+    "linear": {
+     "symbol": "NEARUSDT",
+     "erste1m": "2021-10-11T04:31:00Z"
+    },
+    "spot": {
+     "symbol": "NEARUSDT",
+     "erste1m": "2022-03-11T11:00:00Z"
+    },
+    "inverse": {
+     "symbol": "NEARUSD",
+     "erste1m": "2025-03-03T06:52:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "NEARUSDT",
+     "erste1m": "2020-10-15T08:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "NEARUSDT",
+     "erste1m": "2020-10-14T05:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "NEARUSD-PERP",
+     "erste1m": "2021-12-15T03:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "NEAR-USDT-SWAP",
+     "erste1m": "2020-12-21T08:40:00Z"
+    },
+    "okx_spot": {
+     "symbol": "NEAR-USDT",
+     "erste1m": "2020-12-03T06:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "NEAR-USD",
+     "erste1m": "2022-09-01T16:45:00Z"
+    }
+   }
+  },
+  {
+   "rang": 8,
+   "basis": "BNB",
+   "umsatz24hUsd": 986371162,
+   "maerkte": {
+    "linear": {
+     "symbol": "BNBUSDT",
+     "erste1m": "2021-06-29T07:18:00Z"
+    },
+    "spot": {
+     "symbol": "BNBUSDT",
+     "erste1m": "2022-03-10T10:10:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "BNBUSDT",
+     "erste1m": "2020-02-10T08:01:00Z"
+    },
+    "bn_spot": {
+     "symbol": "BNBUSDT",
+     "erste1m": "2017-11-06T03:54:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "BNBUSD-PERP",
+     "erste1m": "2020-08-21T08:06:00Z"
+    },
+    "okx_swap": {
+     "symbol": "BNB-USDT-SWAP",
+     "erste1m": "2022-12-23T06:58:00Z"
+    },
+    "okx_spot": {
+     "symbol": "BNB-USDT",
+     "erste1m": "2022-12-21T03:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "BNB-USD",
+     "erste1m": "2025-10-22T18:48:00Z"
+    }
+   }
+  },
+  {
+   "rang": 9,
+   "basis": "DOGE",
+   "umsatz24hUsd": 971989783,
+   "maerkte": {
+    "linear": {
+     "symbol": "DOGEUSDT",
+     "erste1m": "2021-06-02T10:44:00Z"
+    },
+    "spot": {
+     "symbol": "DOGEUSDT",
+     "erste1m": "2021-08-31T07:00:00Z"
+    },
+    "inverse": {
+     "symbol": "DOGEUSD",
+     "erste1m": "2025-03-05T06:53:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "DOGEUSDT",
+     "erste1m": "2020-07-10T09:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "DOGEUSDT",
+     "erste1m": "2019-07-05T12:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "DOGEUSD-PERP",
+     "erste1m": "2021-02-02T07:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "DOGE-USDT-SWAP",
+     "erste1m": "2020-07-10T03:19:00Z"
+    },
+    "okx_spot": {
+     "symbol": "DOGE-USDT",
+     "erste1m": "2019-07-18T08:59:00Z"
+    },
+    "cb_spot": {
+     "symbol": "DOGE-USD",
+     "erste1m": "2021-06-03T16:10:00Z"
+    }
+   }
+  },
+  {
+   "rang": 10,
+   "basis": "UNI",
+   "umsatz24hUsd": 720237948,
+   "maerkte": {
+    "linear": {
+     "symbol": "UNIUSDT",
+     "erste1m": "2021-11-30T00:00:00Z"
+    },
+    "spot": {
+     "symbol": "UNIUSDT",
+     "erste1m": "2021-09-22T12:50:00Z"
+    },
+    "inverse": {
+     "symbol": "UNIUSD",
+     "erste1m": "2025-03-06T09:43:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "UNIUSDT",
+     "erste1m": "2020-09-18T07:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "UNIUSDT",
+     "erste1m": "2020-09-17T03:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "UNIUSD-PERP",
+     "erste1m": "2021-04-13T07:05:00Z"
+    },
+    "okx_swap": {
+     "symbol": "UNI-USDT-SWAP",
+     "erste1m": "2020-09-17T04:08:00Z"
+    },
+    "okx_spot": {
+     "symbol": "UNI-USDT",
+     "erste1m": "2020-09-17T02:28:00Z"
+    },
+    "cb_spot": {
+     "symbol": "UNI-USD",
+     "erste1m": "2020-09-17T19:10:00Z"
+    }
+   }
+  },
+  {
+   "rang": 11,
+   "basis": "ENA",
+   "umsatz24hUsd": 631401738,
+   "maerkte": {
+    "linear": {
+     "symbol": "ENAUSDT",
+     "erste1m": "2024-04-02T11:42:00Z"
+    },
+    "spot": {
+     "symbol": "ENAUSDT",
+     "erste1m": "2024-04-02T08:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ENAUSDT",
+     "erste1m": "2024-04-02T12:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ENAUSDT",
+     "erste1m": "2024-04-02T08:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ENA-USDT-SWAP",
+     "erste1m": "2025-09-17T07:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ENA-USDT",
+     "erste1m": "2025-09-17T07:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ENA-USD",
+     "erste1m": "2025-06-05T16:10:00Z"
+    }
+   }
+  },
+  {
+   "rang": 12,
+   "basis": "1000PEPE",
+   "umsatz24hUsd": 626658133,
+   "maerkte": {
+    "linear": {
+     "symbol": "1000PEPEUSDT",
+     "erste1m": "2023-05-03T11:12:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "1000PEPEUSDT",
+     "erste1m": "2023-05-05T16:30:00Z"
+    }
+   }
+  },
+  {
+   "rang": 13,
+   "basis": "SUI",
+   "umsatz24hUsd": 525145403,
+   "maerkte": {
+    "linear": {
+     "symbol": "SUIUSDT",
+     "erste1m": "2023-05-03T13:36:00Z"
+    },
+    "spot": {
+     "symbol": "SUIUSDT",
+     "erste1m": "2023-05-03T12:00:00Z"
+    },
+    "inverse": {
+     "symbol": "SUIUSD",
+     "erste1m": "2025-03-06T09:42:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "SUIUSDT",
+     "erste1m": "2023-05-03T16:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "SUIUSDT",
+     "erste1m": "2023-05-03T12:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "SUIUSD-PERP",
+     "erste1m": "2024-09-18T10:07:00Z"
+    },
+    "okx_swap": {
+     "symbol": "SUI-USDT-SWAP",
+     "erste1m": "2023-05-05T03:55:00Z"
+    },
+    "okx_spot": {
+     "symbol": "SUI-USDT",
+     "erste1m": "2023-05-03T12:10:00Z"
+    },
+    "cb_spot": {
+     "symbol": "SUI-USD",
+     "erste1m": "2023-05-18T16:13:00Z"
+    }
+   }
+  },
+  {
+   "rang": 14,
+   "basis": "WLD",
+   "umsatz24hUsd": 494825127,
+   "maerkte": {
+    "linear": {
+     "symbol": "WLDUSDT",
+     "erste1m": "2023-07-24T11:02:00Z"
+    },
+    "spot": {
+     "symbol": "WLDUSDT",
+     "erste1m": "2023-07-24T07:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "WLDUSDT",
+     "erste1m": "2023-07-24T12:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "WLDUSDT",
+     "erste1m": "2023-07-24T09:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "WLD-USDT-SWAP",
+     "erste1m": "2023-07-24T11:57:00Z"
+    },
+    "okx_spot": {
+     "symbol": "WLD-USDT",
+     "erste1m": "2023-07-24T09:20:00Z"
+    },
+    "cb_spot": {
+     "symbol": "WLD-USD",
+     "erste1m": "2025-04-30T20:49:00Z"
+    }
+   }
+  },
+  {
+   "rang": 15,
+   "basis": "PEPE",
+   "umsatz24hUsd": 448155564,
+   "maerkte": {
+    "spot": {
+     "symbol": "PEPEUSDT",
+     "erste1m": "2023-05-06T08:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "PEPEUSDT",
+     "erste1m": "2023-05-05T18:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "PEPE-USDT-SWAP",
+     "erste1m": "2023-05-03T03:55:00Z"
+    },
+    "okx_spot": {
+     "symbol": "PEPE-USDT",
+     "erste1m": "2023-05-01T09:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "PEPE-USD",
+     "erste1m": "2024-11-13T16:41:00Z"
+    }
+   }
+  },
+  {
+   "rang": 16,
+   "basis": "TRUMP",
+   "umsatz24hUsd": 446699885,
+   "maerkte": {
+    "linear": {
+     "symbol": "TRUMPUSDT",
+     "erste1m": "2025-01-18T10:30:00Z"
+    },
+    "spot": {
+     "symbol": "TRUMPUSDT",
+     "erste1m": "2025-01-18T10:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "TRUMPUSDT",
+     "erste1m": "2025-01-18T13:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "TRUMPUSDT",
+     "erste1m": "2025-01-19T08:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "TRUMP-USDT-SWAP",
+     "erste1m": "2025-01-19T05:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "TRUMP-USDT",
+     "erste1m": "2025-01-19T05:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "TRUMP-USD",
+     "erste1m": "2025-01-21T18:13:00Z"
+    }
+   }
+  },
+  {
+   "rang": 17,
+   "basis": "LINK",
+   "umsatz24hUsd": 402293472,
+   "maerkte": {
+    "linear": {
+     "symbol": "LINKUSDT",
+     "erste1m": "2020-10-21T09:29:00Z"
+    },
+    "spot": {
+     "symbol": "LINKUSDT",
+     "erste1m": "2021-09-22T12:50:00Z"
+    },
+    "inverse": {
+     "symbol": "LINKUSD",
+     "erste1m": "2025-03-05T06:54:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "LINKUSDT",
+     "erste1m": "2020-01-17T08:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "LINKUSDT",
+     "erste1m": "2019-01-16T10:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "LINKUSD-PERP",
+     "erste1m": "2020-08-19T07:01:00Z"
+    },
+    "okx_swap": {
+     "symbol": "LINK-USDT-SWAP",
+     "erste1m": "2020-03-06T11:29:00Z"
+    },
+    "okx_spot": {
+     "symbol": "LINK-USDT",
+     "erste1m": "2018-01-11T11:26:00Z"
+    },
+    "cb_spot": {
+     "symbol": "LINK-USD",
+     "erste1m": "2019-06-27T16:32:00Z"
+    }
+   }
+  },
+  {
+   "rang": 18,
+   "basis": "PUMP",
+   "umsatz24hUsd": 360862019,
+   "maerkte": {
+    "spot": {
+     "symbol": "PUMPUSDT",
+     "erste1m": "2025-07-14T17:10:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "PUMPUSDT",
+     "erste1m": "2025-07-10T07:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "PUMPUSDT",
+     "erste1m": "2025-09-11T12:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "PUMP-USDT-SWAP",
+     "erste1m": "2025-07-14T17:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "PUMP-USDT",
+     "erste1m": "2025-07-18T07:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "PUMP-USD",
+     "erste1m": "2025-07-15T13:18:00Z"
+    }
+   }
+  },
+  {
+   "rang": 19,
+   "basis": "ADA",
+   "umsatz24hUsd": 339310384,
+   "maerkte": {
+    "linear": {
+     "symbol": "ADAUSDT",
+     "erste1m": "2021-03-18T07:53:00Z"
+    },
+    "spot": {
+     "symbol": "ADAUSDT",
+     "erste1m": "2021-10-21T07:30:00Z"
+    },
+    "inverse": {
+     "symbol": "ADAUSD",
+     "erste1m": "2022-03-24T13:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ADAUSDT",
+     "erste1m": "2020-01-31T08:01:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ADAUSDT",
+     "erste1m": "2018-04-17T04:02:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "ADAUSD-PERP",
+     "erste1m": "2020-08-26T07:10:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ADA-USDT-SWAP",
+     "erste1m": "2020-03-10T09:28:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ADA-USDT",
+     "erste1m": "2018-07-23T08:20:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ADA-USD",
+     "erste1m": "2021-03-18T16:05:00Z"
+    }
+   }
+  },
+  {
+   "rang": 20,
+   "basis": "LIT",
+   "umsatz24hUsd": 317160112,
+   "maerkte": {
+    "linear": {
+     "symbol": "LITUSDT",
+     "erste1m": "2025-12-30T13:48:00Z"
+    },
+    "spot": {
+     "symbol": "LITUSDT",
+     "erste1m": "2026-01-15T14:30:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "LITUSDT",
+     "erste1m": "2025-12-23T17:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "LIT-USDT-SWAP",
+     "erste1m": "2025-12-24T03:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "LIT-USDT",
+     "erste1m": "2026-01-15T15:30:00Z"
+    }
+   }
+  },
+  {
+   "rang": 21,
+   "basis": "CLANKER",
+   "umsatz24hUsd": 313345904,
+   "maerkte": {
+    "linear": {
+     "symbol": "CLANKERUSDT",
+     "erste1m": "2025-04-28T10:50:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "CLANKERUSDT",
+     "erste1m": "2025-11-12T12:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "CLANKER-USD",
+     "erste1m": "2025-04-23T16:14:00Z"
+    }
+   }
+  },
+  {
+   "rang": 22,
+   "basis": "AKE",
+   "umsatz24hUsd": 271404646,
+   "maerkte": {
+    "linear": {
+     "symbol": "AKEUSDT",
+     "erste1m": "2025-09-26T13:41:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "AKEUSDT",
+     "erste1m": "2025-09-26T12:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "AKE-USDT-SWAP",
+     "erste1m": "2026-09-16T07:00:00Z"
+    }
+   }
+  },
+  {
+   "rang": 23,
+   "basis": "AAVE",
+   "umsatz24hUsd": 262354877,
+   "maerkte": {
+    "linear": {
+     "symbol": "AAVEUSDT",
+     "erste1m": "2021-05-13T09:21:00Z"
+    },
+    "spot": {
+     "symbol": "AAVEUSDT",
+     "erste1m": "2021-09-23T11:00:00Z"
+    },
+    "inverse": {
+     "symbol": "AAVEUSD",
+     "erste1m": "2025-03-07T09:45:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "AAVEUSDT",
+     "erste1m": "2020-10-16T07:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "AAVEUSDT",
+     "erste1m": "2020-10-15T03:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "AAVEUSD-PERP",
+     "erste1m": "2021-12-29T03:32:00Z"
+    },
+    "okx_swap": {
+     "symbol": "AAVE-USDT-SWAP",
+     "erste1m": "2020-12-10T04:04:00Z"
+    },
+    "okx_spot": {
+     "symbol": "AAVE-USDT",
+     "erste1m": "2020-10-22T06:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "AAVE-USD",
+     "erste1m": "2020-12-15T17:13:00Z"
+    }
+   }
+  },
+  {
+   "rang": 24,
+   "basis": "AVAX",
+   "umsatz24hUsd": 258139105,
+   "maerkte": {
+    "linear": {
+     "symbol": "AVAXUSDT",
+     "erste1m": "2021-09-15T08:32:00Z"
+    },
+    "spot": {
+     "symbol": "AVAXUSDT",
+     "erste1m": "2021-11-12T08:22:00Z"
+    },
+    "inverse": {
+     "symbol": "AVAXUSD",
+     "erste1m": "2025-03-05T06:54:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "AVAXUSDT",
+     "erste1m": "2020-09-23T07:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "AVAXUSDT",
+     "erste1m": "2020-09-22T06:30:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "AVAXUSD-PERP",
+     "erste1m": "2021-11-24T03:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "AVAX-USDT-SWAP",
+     "erste1m": "2020-09-23T04:10:00Z"
+    },
+    "okx_spot": {
+     "symbol": "AVAX-USDT",
+     "erste1m": "2020-09-22T08:30:00Z"
+    },
+    "cb_spot": {
+     "symbol": "AVAX-USD",
+     "erste1m": "2021-09-30T19:03:00Z"
+    }
+   }
+  },
+  {
+   "rang": 25,
+   "basis": "HOT",
+   "umsatz24hUsd": 250429408,
+   "maerkte": {
+    "bn_usdm": {
+     "symbol": "HOTUSDT",
+     "erste1m": "2021-03-30T07:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "HOTUSDT",
+     "erste1m": "2019-02-18T10:00:00Z"
+    }
+   }
+  },
+  {
+   "rang": 26,
+   "basis": "BMT",
+   "umsatz24hUsd": 222972506,
+   "maerkte": {
+    "linear": {
+     "symbol": "BMTUSDT",
+     "erste1m": "2025-03-13T08:50:00Z"
+    },
+    "spot": {
+     "symbol": "BMTUSDT",
+     "erste1m": "2025-03-11T12:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "BMTUSDT",
+     "erste1m": "2025-03-17T13:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "BMTUSDT",
+     "erste1m": "2025-03-18T15:00:00Z"
+    }
+   }
+  },
+  {
+   "rang": 27,
+   "basis": "WLFI",
+   "umsatz24hUsd": 187521801,
+   "maerkte": {
+    "linear": {
+     "symbol": "WLFIUSDT",
+     "erste1m": "2025-08-23T10:40:00Z"
+    },
+    "spot": {
+     "symbol": "WLFIUSDT",
+     "erste1m": "2025-09-01T13:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "WLFIUSDT",
+     "erste1m": "2025-08-23T08:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "WLFIUSDT",
+     "erste1m": "2025-09-01T13:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "WLFI-USDT-SWAP",
+     "erste1m": "2025-08-23T13:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "WLFI-USDT",
+     "erste1m": "2025-09-01T13:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "WLFI-USD",
+     "erste1m": "2025-09-01T14:42:00Z"
+    }
+   }
+  },
+  {
+   "rang": 28,
+   "basis": "JCT",
+   "umsatz24hUsd": 186995820,
+   "maerkte": {
+    "linear": {
+     "symbol": "JCTUSDT",
+     "erste1m": "2025-11-17T10:39:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "JCTUSDT",
+     "erste1m": "2025-11-10T10:30:00Z"
+    }
+   }
+  },
+  {
+   "rang": 29,
+   "basis": "BCH",
+   "umsatz24hUsd": 181000652,
+   "maerkte": {
+    "linear": {
+     "symbol": "BCHUSDT",
+     "erste1m": "2020-12-14T06:51:00Z"
+    },
+    "spot": {
+     "symbol": "BCHUSDT",
+     "erste1m": "2021-10-10T03:20:00Z"
+    },
+    "inverse": {
+     "symbol": "BCHUSD",
+     "erste1m": "2025-03-05T06:54:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "BCHUSDT",
+     "erste1m": "2019-12-19T08:57:00Z"
+    },
+    "bn_spot": {
+     "symbol": "BCHUSDT",
+     "erste1m": "2019-11-28T10:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "BCHUSD-PERP",
+     "erste1m": "2020-09-08T07:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "BCH-USDT-SWAP",
+     "erste1m": "2019-12-28T00:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "BCH-USDT",
+     "erste1m": "2018-11-19T07:20:00Z"
+    },
+    "cb_spot": {
+     "symbol": "BCH-USD",
+     "erste1m": "2017-12-20T01:20:00Z"
+    }
+   }
+  },
+  {
+   "rang": 30,
+   "basis": "LTC",
+   "umsatz24hUsd": 180959703,
+   "maerkte": {
+    "linear": {
+     "symbol": "LTCUSDT",
+     "erste1m": "2020-10-21T09:27:00Z"
+    },
+    "spot": {
+     "symbol": "LTCUSDT",
+     "erste1m": "2021-08-31T07:00:00Z"
+    },
+    "inverse": {
+     "symbol": "LTCUSD",
+     "erste1m": "2022-03-31T09:58:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "LTCUSDT",
+     "erste1m": "2020-01-09T08:09:00Z"
+    },
+    "bn_spot": {
+     "symbol": "LTCUSDT",
+     "erste1m": "2017-12-13T03:32:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "LTCUSD-PERP",
+     "erste1m": "2020-09-08T07:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "LTC-USDT-SWAP",
+     "erste1m": "2019-12-28T00:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "LTC-USDT",
+     "erste1m": "2018-01-11T11:12:00Z"
+    },
+    "cb_spot": {
+     "symbol": "LTC-USD",
+     "erste1m": "2016-08-17T04:24:00Z"
+    }
+   }
+  },
+  {
+   "rang": 31,
+   "basis": "TAO",
+   "umsatz24hUsd": 180566357,
+   "maerkte": {
+    "linear": {
+     "symbol": "TAOUSDT",
+     "erste1m": "2024-01-30T10:30:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "TAOUSDT",
+     "erste1m": "2024-04-11T14:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "TAOUSDT",
+     "erste1m": "2024-04-11T12:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "TAO-USDT-SWAP",
+     "erste1m": "2024-09-20T05:01:00Z"
+    },
+    "okx_spot": {
+     "symbol": "TAO-USDT",
+     "erste1m": "2026-06-30T12:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "TAO-USD",
+     "erste1m": "2025-02-20T17:27:00Z"
+    }
+   }
+  },
+  {
+   "rang": 32,
+   "basis": "FIL",
+   "umsatz24hUsd": 176158649,
+   "maerkte": {
+    "linear": {
+     "symbol": "FILUSDT",
+     "erste1m": "2021-06-29T07:15:00Z"
+    },
+    "spot": {
+     "symbol": "FILUSDT",
+     "erste1m": "2021-10-21T07:30:00Z"
+    },
+    "inverse": {
+     "symbol": "FILUSD",
+     "erste1m": "2025-03-05T06:53:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "FILUSDT",
+     "erste1m": "2020-10-16T06:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "FILUSDT",
+     "erste1m": "2020-10-15T17:00:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "FILUSD-PERP",
+     "erste1m": "2020-10-23T07:03:00Z"
+    },
+    "okx_swap": {
+     "symbol": "FIL-USDT-SWAP",
+     "erste1m": "2020-07-21T09:42:00Z"
+    },
+    "okx_spot": {
+     "symbol": "FIL-USDT",
+     "erste1m": "2020-12-03T06:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "FIL-USD",
+     "erste1m": "2020-12-09T17:08:00Z"
+    }
+   }
+  },
+  {
+   "rang": 33,
+   "basis": "NIGHT",
+   "umsatz24hUsd": 169311560,
+   "maerkte": {
+    "linear": {
+     "symbol": "NIGHTUSDT",
+     "erste1m": "2025-12-09T11:05:00Z"
+    },
+    "spot": {
+     "symbol": "NIGHTUSDT",
+     "erste1m": "2025-12-09T10:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "NIGHTUSDT",
+     "erste1m": "2025-12-10T11:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "NIGHTUSDT",
+     "erste1m": "2026-03-11T15:30:00Z"
+    },
+    "okx_swap": {
+     "symbol": "NIGHT-USDT-SWAP",
+     "erste1m": "2025-12-09T11:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "NIGHT-USDT",
+     "erste1m": "2025-12-09T10:10:00Z"
+    }
+   }
+  },
+  {
+   "rang": 34,
+   "basis": "ONDO",
+   "umsatz24hUsd": 163225657,
+   "maerkte": {
+    "linear": {
+     "symbol": "ONDOUSDT",
+     "erste1m": "2024-01-23T09:59:00Z"
+    },
+    "spot": {
+     "symbol": "ONDOUSDT",
+     "erste1m": "2024-01-18T12:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ONDOUSDT",
+     "erste1m": "2024-01-20T13:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ONDOUSDT",
+     "erste1m": "2025-04-11T14:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ONDO-USDT-SWAP",
+     "erste1m": "2024-08-06T10:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ONDO-USDT",
+     "erste1m": "2024-07-29T08:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ONDO-USD",
+     "erste1m": "2024-01-22T18:21:00Z"
+    }
+   }
+  },
+  {
+   "rang": 35,
+   "basis": "TRX",
+   "umsatz24hUsd": 158785021,
+   "maerkte": {
+    "linear": {
+     "symbol": "TRXUSDT",
+     "erste1m": "2021-08-31T13:14:00Z"
+    },
+    "spot": {
+     "symbol": "TRXUSDT",
+     "erste1m": "2022-02-21T10:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "TRXUSDT",
+     "erste1m": "2020-01-15T08:05:00Z"
+    },
+    "bn_spot": {
+     "symbol": "TRXUSDT",
+     "erste1m": "2018-06-11T11:30:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "TRXUSD-PERP",
+     "erste1m": "2020-09-07T02:03:00Z"
+    },
+    "okx_swap": {
+     "symbol": "TRX-USDT-SWAP",
+     "erste1m": "2020-01-01T00:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "TRX-USDT",
+     "erste1m": "2018-01-11T11:12:00Z"
+    }
+   }
+  },
+  {
+   "rang": 36,
+   "basis": "ARB",
+   "umsatz24hUsd": 156382821,
+   "maerkte": {
+    "linear": {
+     "symbol": "ARBUSDT",
+     "erste1m": "2023-03-23T14:47:00Z"
+    },
+    "spot": {
+     "symbol": "ARBUSDT",
+     "erste1m": "2023-03-23T13:20:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ARBUSDT",
+     "erste1m": "2023-03-23T15:01:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ARBUSDT",
+     "erste1m": "2023-03-23T15:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ARB-USDT-SWAP",
+     "erste1m": "2023-03-23T14:01:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ARB-USDT",
+     "erste1m": "2023-03-23T13:40:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ARB-USD",
+     "erste1m": "2023-03-23T16:16:00Z"
+    }
+   }
+  },
+  {
+   "rang": 37,
+   "basis": "ZRO",
+   "umsatz24hUsd": 146868472,
+   "maerkte": {
+    "linear": {
+     "symbol": "ZROUSDT",
+     "erste1m": "2024-06-20T15:10:00Z"
+    },
+    "spot": {
+     "symbol": "ZROUSDT",
+     "erste1m": "2024-06-20T11:30:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "ZROUSDT",
+     "erste1m": "2024-06-20T14:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "ZROUSDT",
+     "erste1m": "2024-06-20T13:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "ZRO-USDT-SWAP",
+     "erste1m": "2024-06-20T12:25:00Z"
+    },
+    "okx_spot": {
+     "symbol": "ZRO-USDT",
+     "erste1m": "2024-06-20T12:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "ZRO-USD",
+     "erste1m": "2024-06-20T17:49:00Z"
+    }
+   }
+  },
+  {
+   "rang": 38,
+   "basis": "XMR",
+   "umsatz24hUsd": 139528535,
+   "maerkte": {
+    "linear": {
+     "symbol": "XMRUSDT",
+     "erste1m": "2022-01-14T11:37:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "XMRUSDT",
+     "erste1m": "2020-02-03T08:03:00Z"
+    }
+   }
+  },
+  {
+   "rang": 39,
+   "basis": "INJ",
+   "umsatz24hUsd": 135310132,
+   "maerkte": {
+    "linear": {
+     "symbol": "INJUSDT",
+     "erste1m": "2022-08-17T07:58:00Z"
+    },
+    "spot": {
+     "symbol": "INJUSDT",
+     "erste1m": "2022-09-16T10:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "INJUSDT",
+     "erste1m": "2022-08-17T02:45:00Z"
+    },
+    "bn_spot": {
+     "symbol": "INJUSDT",
+     "erste1m": "2020-10-21T04:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "INJ-USDT-SWAP",
+     "erste1m": "2023-11-30T11:55:00Z"
+    },
+    "okx_spot": {
+     "symbol": "INJ-USDT",
+     "erste1m": "2023-11-30T10:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "INJ-USD",
+     "erste1m": "2022-09-20T16:48:00Z"
+    }
+   }
+  },
+  {
+   "rang": 40,
+   "basis": "XLM",
+   "umsatz24hUsd": 131967681,
+   "maerkte": {
+    "linear": {
+     "symbol": "XLMUSDT",
+     "erste1m": "2021-08-31T06:18:00Z"
+    },
+    "spot": {
+     "symbol": "XLMUSDT",
+     "erste1m": "2021-09-06T01:50:00Z"
+    },
+    "inverse": {
+     "symbol": "XLMUSD",
+     "erste1m": "2025-03-06T09:42:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "XLMUSDT",
+     "erste1m": "2020-01-20T08:03:00Z"
+    },
+    "bn_spot": {
+     "symbol": "XLMUSDT",
+     "erste1m": "2018-05-31T09:30:00Z"
+    },
+    "bn_coinm": {
+     "symbol": "XLMUSD-PERP",
+     "erste1m": "2021-04-16T07:03:00Z"
+    },
+    "okx_swap": {
+     "symbol": "XLM-USDT-SWAP",
+     "erste1m": "2020-05-11T03:20:00Z"
+    },
+    "okx_spot": {
+     "symbol": "XLM-USDT",
+     "erste1m": "2018-01-11T11:16:00Z"
+    },
+    "cb_spot": {
+     "symbol": "XLM-USD",
+     "erste1m": "2019-03-14T16:15:00Z"
+    }
+   }
+  },
+  {
+   "rang": 41,
+   "basis": "CAP",
+   "umsatz24hUsd": 128129722,
+   "maerkte": {
+    "linear": {
+     "symbol": "CAPUSDT",
+     "erste1m": "2026-06-29T03:40:00Z"
+    },
+    "spot": {
+     "symbol": "CAPUSDT",
+     "erste1m": "2026-06-26T12:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "CAPUSDT",
+     "erste1m": "2026-06-27T11:45:00Z"
+    },
+    "okx_swap": {
+     "symbol": "CAP-USDT-SWAP",
+     "erste1m": "2026-06-26T12:30:00Z"
+    },
+    "cb_spot": {
+     "symbol": "CAP-USD",
+     "erste1m": "2026-06-26T12:11:00Z"
+    }
+   }
+  },
+  {
+   "rang": 42,
+   "basis": "IDOL",
+   "umsatz24hUsd": 123248712,
+   "maerkte": {
+    "bn_usdm": {
+     "symbol": "IDOLUSDT",
+     "erste1m": "2025-07-04T09:15:00Z"
+    }
+   }
+  },
+  {
+   "rang": 43,
+   "basis": "AGT",
+   "umsatz24hUsd": 118705145,
+   "maerkte": {
+    "bn_usdm": {
+     "symbol": "AGTUSDT",
+     "erste1m": "2025-05-20T10:30:00Z"
+    }
+   }
+  },
+  {
+   "rang": 44,
+   "basis": "XPL",
+   "umsatz24hUsd": 111703621,
+   "maerkte": {
+    "linear": {
+     "symbol": "XPLUSDT",
+     "erste1m": "2025-08-22T11:10:00Z"
+    },
+    "spot": {
+     "symbol": "XPLUSDT",
+     "erste1m": "2025-09-25T13:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "XPLUSDT",
+     "erste1m": "2025-08-22T09:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "XPLUSDT",
+     "erste1m": "2025-09-25T13:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "XPL-USDT-SWAP",
+     "erste1m": "2025-08-28T11:01:00Z"
+    },
+    "okx_spot": {
+     "symbol": "XPL-USDT",
+     "erste1m": "2025-09-25T13:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "XPL-USD",
+     "erste1m": "2025-12-02T17:11:00Z"
+    }
+   }
+  },
+  {
+   "rang": 45,
+   "basis": "QNT",
+   "umsatz24hUsd": 110325554,
+   "maerkte": {
+    "linear": {
+     "symbol": "QNTUSDT",
+     "erste1m": "2023-06-19T09:15:00Z"
+    },
+    "spot": {
+     "symbol": "QNTUSDT",
+     "erste1m": "2021-10-22T10:20:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "QNTUSDT",
+     "erste1m": "2022-10-20T02:30:00Z"
+    },
+    "bn_spot": {
+     "symbol": "QNTUSDT",
+     "erste1m": "2021-07-29T06:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "QNT-USDT-SWAP",
+     "erste1m": "2026-06-05T10:30:00Z"
+    },
+    "cb_spot": {
+     "symbol": "QNT-USD",
+     "erste1m": "2021-06-24T16:38:00Z"
+    }
+   }
+  },
+  {
+   "rang": 46,
+   "basis": "STRK",
+   "umsatz24hUsd": 109634595,
+   "maerkte": {
+    "linear": {
+     "symbol": "STRKUSDT",
+     "erste1m": "2024-02-20T14:40:00Z"
+    },
+    "spot": {
+     "symbol": "STRKUSDT",
+     "erste1m": "2024-02-20T12:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "STRKUSDT",
+     "erste1m": "2024-02-20T17:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "STRKUSDT",
+     "erste1m": "2024-02-20T13:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "STRK-USDT-SWAP",
+     "erste1m": "2024-02-20T12:55:00Z"
+    },
+    "okx_spot": {
+     "symbol": "STRK-USDT",
+     "erste1m": "2024-02-20T12:40:00Z"
+    },
+    "cb_spot": {
+     "symbol": "STRK-USD",
+     "erste1m": "2024-02-21T19:46:00Z"
+    }
+   }
+  },
+  {
+   "rang": 47,
+   "basis": "VVV",
+   "umsatz24hUsd": 106978925,
+   "maerkte": {
+    "linear": {
+     "symbol": "VVVUSDT",
+     "erste1m": "2025-01-28T04:47:00Z"
+    },
+    "spot": {
+     "symbol": "VVVUSDT",
+     "erste1m": "2025-03-21T10:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "VVVUSDT",
+     "erste1m": "2025-01-29T08:15:00Z"
+    },
+    "okx_swap": {
+     "symbol": "VVV-USDT-SWAP",
+     "erste1m": "2026-07-03T06:00:00Z"
+    },
+    "okx_spot": {
+     "symbol": "VVV-USDT",
+     "erste1m": "2026-09-15T14:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "VVV-USD",
+     "erste1m": "2025-01-28T00:40:00Z"
+    }
+   }
+  },
+  {
+   "rang": 48,
+   "basis": "HUMA",
+   "umsatz24hUsd": 101582843,
+   "maerkte": {
+    "linear": {
+     "symbol": "HUMAUSDT",
+     "erste1m": "2025-05-26T13:11:00Z"
+    },
+    "spot": {
+     "symbol": "HUMAUSDT",
+     "erste1m": "2025-05-26T13:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "HUMAUSDT",
+     "erste1m": "2025-05-26T13:00:00Z"
+    },
+    "bn_spot": {
+     "symbol": "HUMAUSDT",
+     "erste1m": "2025-05-26T13:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "HUMA-USDT-SWAP",
+     "erste1m": "2025-05-26T13:30:00Z"
+    },
+    "okx_spot": {
+     "symbol": "HUMA-USDT",
+     "erste1m": "2025-05-26T13:00:00Z"
+    }
+   }
+  },
+  {
+   "rang": 49,
+   "basis": "PENGU",
+   "umsatz24hUsd": 101497046,
+   "maerkte": {
+    "linear": {
+     "symbol": "PENGUUSDT",
+     "erste1m": "2024-12-17T14:38:00Z"
+    },
+    "spot": {
+     "symbol": "PENGUUSDT",
+     "erste1m": "2024-12-17T14:00:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "PENGUUSDT",
+     "erste1m": "2024-12-17T16:15:00Z"
+    },
+    "bn_spot": {
+     "symbol": "PENGUUSDT",
+     "erste1m": "2024-12-17T14:00:00Z"
+    },
+    "okx_swap": {
+     "symbol": "PENGU-USDT-SWAP",
+     "erste1m": "2024-12-17T15:55:00Z"
+    },
+    "okx_spot": {
+     "symbol": "PENGU-USDT",
+     "erste1m": "2024-12-17T14:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "PENGU-USD",
+     "erste1m": "2025-02-13T17:16:00Z"
+    }
+   }
+  },
+  {
+   "rang": 50,
+   "basis": "USELESS",
+   "umsatz24hUsd": 97888253,
+   "maerkte": {
+    "linear": {
+     "symbol": "USELESSUSDT",
+     "erste1m": "2025-07-10T11:23:00Z"
+    },
+    "bn_usdm": {
+     "symbol": "USELESSUSDT",
+     "erste1m": "2025-08-15T12:15:00Z"
+    },
+    "okx_swap": {
+     "symbol": "USELESS-USDT-SWAP",
+     "erste1m": "2025-07-25T10:00:00Z"
+    },
+    "cb_spot": {
+     "symbol": "USELESS-USD",
+     "erste1m": "2025-08-20T16:11:00Z"
+    }
+   }
+  }
+ ],
+ "detail": {
+  "BTC": {
+   "maerkteGesamt": {
+    "linear": 10,
+    "spot": 10,
+    "inverse": 3,
+    "bn_usdm": 6,
+    "bn_spot": 15,
+    "bn_coinm": 3,
+    "okx_swap": 2,
+    "okx_spot": 8,
+    "cb_spot": 5
+   },
+   "futuresTermin": {
+    "linear": 8,
+    "spot": 0,
+    "inverse": 2,
+    "bn_usdm": 2,
+    "bn_spot": 0,
+    "bn_coinm": 2,
+    "okx_swap": 0,
+    "okx_spot": 0,
+    "cb_spot": 0
+   },
+   "rang": 1,
+   "umsatz24hUsd": 49449199727,
+   "liste": [
+    {
+     "kat": "linear",
+     "symbol": "BTCPERP",
+     "quote": "USDC",
+     "art": "perp",
+     "erste1m": "2022-01-14T02:55:00Z",
+     "minutenSeitdem": 2528003,
+     "umsatz24hUsd": 49480750,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "linear",
+     "symbol": "BTCUSDT",
+     "quote": "USDT",
+     "art": "perp",
+     "erste1m": "2020-03-25T10:36:00Z",
+     "minutenSeitdem": 3477942,
+     "umsatz24hUsd": 7606164643,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "spot",
+     "symbol": "BTCUSDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2021-07-05T12:00:00Z",
+     "minutenSeitdem": 2805378,
+     "umsatz24hUsd": 1230434933,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "BTCUSDC",
+     "quote": "USDC",
+     "art": "spot",
+     "erste1m": "2021-12-09T09:56:00Z",
+     "minutenSeitdem": 2579422,
+     "umsatz24hUsd": 53393803,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "BTCUSDE",
+     "quote": "USDE",
+     "art": "spot",
+     "erste1m": "2024-06-05T08:00:00Z",
+     "minutenSeitdem": 1270578,
+     "umsatz24hUsd": 365189,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "BTCUSD",
+     "quote": "USD",
+     "art": "spot",
+     "erste1m": "2026-04-16T10:00:00Z",
+     "minutenSeitdem": 291258,
+     "umsatz24hUsd": 13118,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "BTCUSD1",
+     "quote": "USD1",
+     "art": "spot",
+     "erste1m": "2026-04-22T09:00:00Z",
+     "minutenSeitdem": 282678,
+     "umsatz24hUsd": 172124,
+     "funding": null
+    },
+    {
+     "kat": "inverse",
+     "symbol": "BTCUSD",
+     "quote": "USD",
+     "art": "perp",
+     "erste1m": "2018-11-14T16:00:00Z",
+     "minutenSeitdem": 4193298,
+     "umsatz24hUsd": 480541729,
+     "funding": {
+      "rate": -0.00004653,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_usdm",
+     "symbol": "BTCUSDT",
+     "quote": "USDT",
+     "art": "perp",
+     "erste1m": "2019-09-08T17:57:00Z",
+     "minutenSeitdem": 3764061,
+     "umsatz24hUsd": 18381706895,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_usdm",
+     "symbol": "BTCUSDC",
+     "quote": "USDC",
+     "art": "perp",
+     "erste1m": "2024-01-04T12:31:00Z",
+     "minutenSeitdem": 1490627,
+     "umsatz24hUsd": 4474695248,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_usdm",
+     "symbol": "BTCUSD1",
+     "quote": "USD1",
+     "art": "perp",
+     "erste1m": "2026-05-18T09:00:00Z",
+     "minutenSeitdem": 245238,
+     "umsatz24hUsd": 37798828,
+     "funding": {
+      "rate": -0.00005883,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "BTCUSDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2017-08-17T04:00:00Z",
+     "minutenSeitdem": 4847778,
+     "umsatz24hUsd": 1517298057,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "BTCUSDC",
+     "quote": "USDC",
+     "art": "spot",
+     "erste1m": "2018-12-15T03:11:00Z",
+     "minutenSeitdem": 4149427,
+     "umsatz24hUsd": 388813321,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "BTCFDUSD",
+     "quote": "FDUSD",
+     "art": "spot",
+     "erste1m": "2023-08-04T08:00:00Z",
+     "minutenSeitdem": 1711218,
+     "umsatz24hUsd": 57380291,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "BTCUSD",
+     "quote": "USD",
+     "art": "spot",
+     "erste1m": "2025-12-04T08:00:00Z",
+     "minutenSeitdem": 482898,
+     "umsatz24hUsd": 205149,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "BTCUSD1",
+     "quote": "USD1",
+     "art": "spot",
+     "erste1m": "2025-12-04T08:00:00Z",
+     "minutenSeitdem": 482898,
+     "umsatz24hUsd": 82086319,
+     "funding": null
+    },
+    {
+     "kat": "bn_coinm",
+     "symbol": "BTCUSD-PERP",
+     "quote": "USD",
+     "art": "perp",
+     "erste1m": "2020-08-11T07:02:00Z",
+     "minutenSeitdem": 3277996,
+     "umsatz24hUsd": 1237991506,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "okx_swap",
+     "symbol": "BTC-USD-SWAP",
+     "quote": "USD",
+     "art": "perp",
+     "erste1m": "2019-10-01T00:00:00Z",
+     "minutenSeitdem": 3732018,
+     "umsatz24hUsd": 753484217,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "okx_swap",
+     "symbol": "BTC-USDT-SWAP",
+     "quote": "USDT",
+     "art": "perp",
+     "erste1m": "2019-12-16T06:09:00Z",
+     "minutenSeitdem": 3622209,
+     "umsatz24hUsd": 11126622930,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "okx_spot",
+     "symbol": "BTC-USDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2018-01-11T11:12:00Z",
+     "minutenSeitdem": 4635666,
+     "umsatz24hUsd": 803540266,
+     "funding": null
+    },
+    {
+     "kat": "okx_spot",
+     "symbol": "BTC-USDC",
+     "quote": "USDC",
+     "art": "spot",
+     "erste1m": "2025-08-21T08:03:00Z",
+     "minutenSeitdem": 634095,
+     "umsatz24hUsd": 85127429,
+     "funding": null
+    },
+    {
+     "kat": "cb_spot",
+     "symbol": "BTC-USDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2021-05-04T01:36:00Z",
+     "minutenSeitdem": 2895282,
+     "umsatz24hUsd": 2218146,
+     "funding": null
+    },
+    {
+     "kat": "cb_spot",
+     "symbol": "BTC-USD",
+     "quote": "USD",
+     "art": "spot",
+     "erste1m": "2015-07-20T21:00:00Z",
+     "minutenSeitdem": 5939718,
+     "umsatz24hUsd": 1012159660,
+     "funding": null
+    }
+   ]
+  },
+  "ETH": {
+   "maerkteGesamt": {
+    "linear": 10,
+    "spot": 10,
+    "inverse": 3,
+    "bn_usdm": 7,
+    "bn_spot": 16,
+    "bn_coinm": 3,
+    "okx_swap": 2,
+    "okx_spot": 9,
+    "cb_spot": 6
+   },
+   "futuresTermin": {
+    "linear": 8,
+    "spot": 0,
+    "inverse": 2,
+    "bn_usdm": 2,
+    "bn_spot": 0,
+    "bn_coinm": 2,
+    "okx_swap": 0,
+    "okx_spot": 0,
+    "cb_spot": 0
+   },
+   "rang": 2,
+   "umsatz24hUsd": 32822558565,
+   "liste": [
+    {
+     "kat": "linear",
+     "symbol": "ETHPERP",
+     "quote": "USDC",
+     "art": "perp",
+     "erste1m": "2022-08-05T07:59:00Z",
+     "minutenSeitdem": 2235379,
+     "umsatz24hUsd": 13821753,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "linear",
+     "symbol": "ETHUSDT",
+     "quote": "USDT",
+     "art": "perp",
+     "erste1m": "2021-03-15T00:00:00Z",
+     "minutenSeitdem": 2967378,
+     "umsatz24hUsd": 3439308460,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "spot",
+     "symbol": "ETHUSDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2021-07-05T12:00:00Z",
+     "minutenSeitdem": 2805378,
+     "umsatz24hUsd": 331006213,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "ETHUSDC",
+     "quote": "USDC",
+     "art": "spot",
+     "erste1m": "2021-12-09T10:04:00Z",
+     "minutenSeitdem": 2579414,
+     "umsatz24hUsd": 20926134,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "ETHUSDE",
+     "quote": "USDE",
+     "art": "spot",
+     "erste1m": "2024-06-05T08:00:00Z",
+     "minutenSeitdem": 1270578,
+     "umsatz24hUsd": 167144,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "ETHUSD",
+     "quote": "USD",
+     "art": "spot",
+     "erste1m": "2026-04-16T10:30:00Z",
+     "minutenSeitdem": 291228,
+     "umsatz24hUsd": 61138,
+     "funding": null
+    },
+    {
+     "kat": "spot",
+     "symbol": "ETHUSD1",
+     "quote": "USD1",
+     "art": "spot",
+     "erste1m": "2026-04-22T09:30:00Z",
+     "minutenSeitdem": 282648,
+     "umsatz24hUsd": 261794,
+     "funding": null
+    },
+    {
+     "kat": "inverse",
+     "symbol": "ETHUSD",
+     "quote": "USD",
+     "art": "perp",
+     "erste1m": "2019-01-25T04:00:00Z",
+     "minutenSeitdem": 4090338,
+     "umsatz24hUsd": 68267076,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_usdm",
+     "symbol": "ETHUSDT",
+     "quote": "USDT",
+     "art": "perp",
+     "erste1m": "2019-11-27T07:45:00Z",
+     "minutenSeitdem": 3649473,
+     "umsatz24hUsd": 12037854997,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_usdm",
+     "symbol": "ETHUSDC",
+     "quote": "USDC",
+     "art": "perp",
+     "erste1m": "2024-01-04T12:36:00Z",
+     "minutenSeitdem": 1490622,
+     "umsatz24hUsd": 3018438467,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_usdm",
+     "symbol": "ETHUSD1",
+     "quote": "USD1",
+     "art": "perp",
+     "erste1m": "2026-07-03T09:04:00Z",
+     "minutenSeitdem": 178994,
+     "umsatz24hUsd": 5723431,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "ETHUSDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2017-08-17T04:00:00Z",
+     "minutenSeitdem": 4847778,
+     "umsatz24hUsd": 725954609,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "ETHUSDC",
+     "quote": "USDC",
+     "art": "spot",
+     "erste1m": "2018-12-15T03:21:00Z",
+     "minutenSeitdem": 4149417,
+     "umsatz24hUsd": 249741199,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "ETHFDUSD",
+     "quote": "FDUSD",
+     "art": "spot",
+     "erste1m": "2023-08-04T08:00:00Z",
+     "minutenSeitdem": 1711218,
+     "umsatz24hUsd": 14476096,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "ETHUSD1",
+     "quote": "USD1",
+     "art": "spot",
+     "erste1m": "2025-12-11T08:00:00Z",
+     "minutenSeitdem": 472818,
+     "umsatz24hUsd": 110219056,
+     "funding": null
+    },
+    {
+     "kat": "bn_spot",
+     "symbol": "ETHUSD",
+     "quote": "USD",
+     "art": "spot",
+     "erste1m": "2026-03-03T08:00:00Z",
+     "minutenSeitdem": 354738,
+     "umsatz24hUsd": 139209,
+     "funding": null
+    },
+    {
+     "kat": "bn_coinm",
+     "symbol": "ETHUSD-PERP",
+     "quote": "USD",
+     "art": "perp",
+     "erste1m": "2020-08-18T07:01:00Z",
+     "minutenSeitdem": 3267917,
+     "umsatz24hUsd": 636774888,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "okx_swap",
+     "symbol": "ETH-USD-SWAP",
+     "quote": "USD",
+     "art": "perp",
+     "erste1m": "2019-10-01T00:00:00Z",
+     "minutenSeitdem": 3732018,
+     "umsatz24hUsd": 530380445,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "okx_swap",
+     "symbol": "ETH-USDT-SWAP",
+     "quote": "USDT",
+     "art": "perp",
+     "erste1m": "2019-12-25T00:00:00Z",
+     "minutenSeitdem": 3609618,
+     "umsatz24hUsd": 10641826650,
+     "funding": {
+      "rate": 0.0001,
+      "stunden": 8
+     }
+    },
+    {
+     "kat": "okx_spot",
+     "symbol": "ETH-USDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2018-01-11T11:12:00Z",
+     "minutenSeitdem": 4635666,
+     "umsatz24hUsd": 526930827,
+     "funding": null
+    },
+    {
+     "kat": "okx_spot",
+     "symbol": "ETH-USDC",
+     "quote": "USDC",
+     "art": "spot",
+     "erste1m": "2025-08-21T08:07:00Z",
+     "minutenSeitdem": 634091,
+     "umsatz24hUsd": 36464890,
+     "funding": null
+    },
+    {
+     "kat": "cb_spot",
+     "symbol": "ETH-USD",
+     "quote": "USD",
+     "art": "spot",
+     "erste1m": "2016-05-18T00:14:00Z",
+     "minutenSeitdem": 5504644,
+     "umsatz24hUsd": 392131074,
+     "funding": null
+    },
+    {
+     "kat": "cb_spot",
+     "symbol": "ETH-USDT",
+     "quote": "USDT",
+     "art": "spot",
+     "erste1m": "2021-05-04T01:30:00Z",
+     "minutenSeitdem": 2895288,
+     "umsatz24hUsd": 3010146,
+     "funding": null
+    }
+   ]
+  }
+ },
+ "funding": {
+  "gemessen": "2026-11-04T16:18:16.242Z",
+  "intervalle": {
+   "bybit": {
+    "1": 2,
+    "4": 412,
+    "8": 193
+   },
+   "binance": {
+    "1": 1,
+    "4": 428,
+    "8": 130
+   },
+   "okx": {
+    "4": 213,
+    "8": 91
+   },
+   "hyperliquid": {
+    "1": 179
+   }
+  }
+ }
+}
